@@ -1,0 +1,151 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #f8f3eb;
+  color: #3f342d;
+}
+
+.cafe {
+  min-height: 100vh;
+}
+
+.cafe-header {
+  background: #6f8065;
+  color: white;
+  padding: 50px 10%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  font-family: Arial, sans-serif;
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+}
+
+h1 {
+  margin: 0;
+  font-size: 3rem;
+}
+
+.subtitle {
+  margin: 12px 0 0;
+  font-size: 1.1rem;
+}
+
+.order-count {
+  background: #f3dfb8;
+  color: #4b3b30;
+  padding: 14px 20px;
+  border-radius: 30px;
+  white-space: nowrap;
+  font-family: Arial, sans-serif;
+}
+
+main {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 45px 25px;
+}
+
+main h2 {
+  text-align: center;
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+
+.menu {
+  display: grid;
+  gap: 18px;
+}
+
+.menu-card {
+  background: white;
+  border: 1px solid #e4d8c8;
+  border-radius: 18px;
+  padding: 22px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 4px 12px rgba(80, 60, 40, 0.08);
+}
+
+.menu-icon {
+  font-size: 2.7rem;
+  min-width: 65px;
+  text-align: center;
+}
+
+.menu-info {
+  flex: 1;
+}
+
+.menu-info h3 {
+  margin: 0 0 6px;
+  font-size: 1.3rem;
+}
+
+.menu-info p {
+  margin: 0;
+  color: #75685e;
+  line-height: 1.5;
+}
+
+.menu-action {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.menu-action span {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+button {
+  border: none;
+  background: #b4775e;
+  color: white;
+  padding: 9px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background: #96604c;
+}
+
+footer {
+  text-align: center;
+  padding: 30px;
+  color: #8a7b6e;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 650px) {
+  .cafe-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 2.3rem;
+  }
+
+  .menu-card {
+    align-items: flex-start;
+  }
+
+  .menu-action {
+    align-items: flex-end;
+  }
+}
