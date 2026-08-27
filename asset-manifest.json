@@ -1,15 +1,15 @@
 {
   "files": {
-    "main.css": "/SDC445-5.5-Cozy-Cafe/static/css/main.ae44f756.css",
-    "main.js": "/SDC445-5.5-Cozy-Cafe/static/js/main.ef92b5ce.js",
-    "static/js/453.c2f8a5c9.chunk.js": "/SDC445-5.5-Cozy-Cafe/static/js/453.c2f8a5c9.chunk.js",
-    "index.html": "/SDC445-5.5-Cozy-Cafe/index.html",
-    "main.ae44f756.css.map": "/SDC445-5.5-Cozy-Cafe/static/css/main.ae44f756.css.map",
-    "main.ef92b5ce.js.map": "/SDC445-5.5-Cozy-Cafe/static/js/main.ef92b5ce.js.map",
-    "453.c2f8a5c9.chunk.js.map": "/SDC445-5.5-Cozy-Cafe/static/js/453.c2f8a5c9.chunk.js.map"
+    "main.css": "/SDC445-UX-II-Cozy-Cafe/static/css/main.ae44f756.css",
+    "main.js": "/SDC445-UX-II-Cozy-Cafe/static/js/main.b5f674dc.js",
+    "static/js/453.c2f8a5c9.chunk.js": "/SDC445-UX-II-Cozy-Cafe/static/js/453.c2f8a5c9.chunk.js",
+    "index.html": "/SDC445-UX-II-Cozy-Cafe/index.html",
+    "main.ae44f756.css.map": "/SDC445-UX-II-Cozy-Cafe/static/css/main.ae44f756.css.map",
+    "main.b5f674dc.js.map": "/SDC445-UX-II-Cozy-Cafe/static/js/main.b5f674dc.js.map",
+    "453.c2f8a5c9.chunk.js.map": "/SDC445-UX-II-Cozy-Cafe/static/js/453.c2f8a5c9.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.ae44f756.css",
-    "static/js/main.ef92b5ce.js"
+    "static/js/main.b5f674dc.js"
   ]
 }
